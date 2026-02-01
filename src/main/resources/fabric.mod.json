@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "villagertracker",
+  "version": "${version}",
+  "name": "Villager Tracker",
+  "description": "Tracks villagers: profession, trade level, location, and trading status.",
+  "authors": ["Fanie Venter"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main":   ["com.fanieventer.villagertracker.VillagerTracker"],
+    "client": ["com.fanieventer.villagertracker.VillagerTrackerClient"]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "minecraft":    "~1.21.11",
+    "java":         ">=21",
+    "fabric-api":   "*"
+  }
+}
